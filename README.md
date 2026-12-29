@@ -1,5 +1,7 @@
 # SAMBA: Toward an EEG Foundation Model via Differential Mamba and Coordinate-Driven Spatial Embedding
 
+![SAMBA Total Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FJiazhen-Hong%2FSAMBA%2Fmain%2Fbadges%2Fdownloads-all.json)
+
 **Accepted to the NeurReps 2026 Proceedings Track at NeurIPS 2026.**
 
 **Last updated: November 2026**
